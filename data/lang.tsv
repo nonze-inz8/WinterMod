@@ -1,0 +1,165 @@
+Зима	Winter	Invierno	Winter	Hiver	Inverno	冬季	ウィンター	겨울	Kış
+Снегопад	Snowfall	Nevada	Schneefall	Chute de neige	Nevasca	降雪	降雪	강설	Kar yağışı
+Погода	Weather	Clima	Wetter	Météo	Clima	天气	天候	날씨	Hava
+Мир	World	Mundo	Welt	Monde	Mundo	世界	ワールド	월드	Dünya
+Эффекты	Effects	Efectos	Effekte	Effets	Efeitos	效果	エフェクト	효과	Efektler
+Объекты	Objects	Objetos	Objekte	Objets	Objetos	物体	オブジェクト	오브젝트	Nesneler
+Гирлянды	Garlands	Guirnaldas	Lichterketten	Guirlandes	Pisca-piscas	彩灯	イルミネーション	전구 장식	Işık zincirleri
+Декор	Decor	Decoración	Deko	Décor	Decoração	装饰	デコレーション	장식	Dekor
+Система	System	Sistema	System	Système	Sistema	系统	システム	시스템	Sistem
+Плотность	Density	Densidad	Dichte	Densité	Densidade	密度	密度	밀도	Yoğunluk
+Размер снежинок	Flake size	Tamaño de copos	Flockengröße	Taille des flocons	Tamanho dos flocos	雪花大小	雪片サイズ	눈송이 크기	Kar tanesi boyutu
+Ветер	Wind	Viento	Wind	Vent	Vento	风	風	바람	Rüzgar
+Меняется сразу, без перезагрузки.	Applies instantly, no reload.	Se aplica al instante, sin recargar.	Wirkt sofort, ohne Neuladen.	S'applique immédiatement, sans rechargement.	Aplica na hora, sem recarregar.	立即生效，无需重新加载。	即時反映、再読み込み不要。	즉시 적용, 다시 불러올 필요 없음.	Anında uygulanır, yeniden yükleme yok.
+Сейчас: 	Now: 	Ahora: 	Jetzt: 	Actuel : 	Agora: 	当前：	現在：	현재: 	Şu an: 
+  ·  ветер {0:0} м/с  ·  видимость {1:0.0} км	  ·  wind {0:0} m/s  ·  visibility {1:0.0} km	  ·  viento {0:0} m/s  ·  visibilidad {1:0.0} km	  ·  Wind {0:0} m/s  ·  Sicht {1:0.0} km	  ·  vent {0:0} m/s  ·  visibilité {1:0.0} km	  ·  vento {0:0} m/s  ·  visibilidade {1:0.0} km	  ·  风速 {0:0} 米/秒  ·  能见度 {1:0.0} 公里	  ·  風速 {0:0} m/s  ·  視程 {1:0.0} km	  ·  풍속 {0:0} m/s  ·  시정 {1:0.0} km	  ·  rüzgar {0:0} m/s  ·  görüş {1:0.0} km
+\nАвто: меняется по игровым часам, у всех игроков одинаково	\nAuto: follows the in-game clock, same for every player	\nAuto: sigue el reloj del juego, igual para todos	\nAuto: folgt der Spieluhr, für alle Spieler gleich	\nAuto : suit l'horloge du jeu, identique pour tous	\nAuto: segue o relógio do jogo, igual para todos	\n自动：跟随游戏时间，所有玩家一致	\n自動：ゲーム内時計に従い、全員同じ	\n자동: 게임 시계를 따르며 모든 플레이어에게 동일	\nOtomatik: oyun saatine göre, herkes için aynı
+Усилить погоду игры (облака, ветер, дымка)	Boost game weather (clouds, wind, haze)	Reforzar el clima del juego (nubes, viento, bruma)	Spielwetter verstärken (Wolken, Wind, Dunst)	Renforcer la météo du jeu (nuages, vent, brume)	Reforçar o clima do jogo (nuvens, vento, névoa)	增强游戏天气（云、风、雾霭）	ゲームの天候を強化（雲・風・もや）	게임 날씨 강화 (구름, 바람, 연무)	Oyun havasını güçlendir (bulut, rüzgar, pus)
+Выключено — родная картинка игры + наш снег. Включено — мягко добавляет облачность, ветер и сгущает родную дымку по режиму, свет и вода не темнеют.	Off: the game's own look plus our snow. On: gently adds cloud cover and wind and thickens the game's haze per preset; light and water stay bright.	Desactivado: aspecto original del juego más nuestra nieve. Activado: añade nubes y viento y espesa la bruma según el modo; la luz y el agua no se oscurecen.	Aus: Originaloptik plus unser Schnee. An: fügt sanft Wolken und Wind hinzu und verdichtet den Dunst je nach Modus; Licht und Wasser bleiben hell.	Désactivé : rendu d'origine + notre neige. Activé : ajoute doucement nuages et vent et épaissit la brume selon le mode ; lumière et eau restent claires.	Desligado: visual original do jogo + nossa neve. Ligado: adiciona nuvens e vento e engrossa a névoa conforme o modo; luz e água não escurecem.	关闭：游戏原始画面加上我们的雪。开启：按模式柔和增加云量和风，加浓原有雾霭，光照和水面不会变暗。	オフ：ゲーム本来の見た目＋本MODの雪。オン：プリセットに応じて雲と風を穏やかに加え、もやを濃くします。光と水は暗くなりません。	끄기: 게임 원래 화면 + 우리 눈. 켜기: 모드에 따라 구름과 바람을 부드럽게 더하고 연무를 짙게 함. 빛과 물은 어두워지지 않음.	Kapalı: oyunun kendi görüntüsü + bizim kar. Açık: moda göre bulut ve rüzgarı yumuşakça ekler, pusu yoğunlaştırır; ışık ve su kararmaz.
+Позёмка	Ground drift	Ventisca rasante	Schneetreiben	Neige soufflée	Neve rasteira	地吹雪	地吹雪	땅날림눈	Yerde kar savrulması
+Время суток	Time of day	Hora del día	Tageszeit	Heure du jour	Hora do dia	时间	時刻	시간대	Günün saati
+Время  	Time  	Hora  	Zeit  	Heure  	Hora  	时间  	時刻  	시간  	Saat  
+Утро	Morning	Mañana	Morgen	Matin	Manhã	早晨	朝	아침	Sabah
+День	Day	Día	Tag	Jour	Dia	白天	昼	낮	Gündüz
+Закат	Sunset	Atardecer	Sonnenuntergang	Coucher de soleil	Pôr do sol	日落	夕暮れ	일몰	Gün batımı
+Ночь	Night	Noche	Nacht	Nuit	Noite	夜晚	夜	밤	Gece
+доступно в миссии	available in a mission	disponible en una misión	in einer Mission verfügbar	disponible en mission	disponível em missão	在任务中可用	ミッション中に利用可能	미션 중에 사용 가능	görevde kullanılabilir
+Салют	Fireworks	Fuegos artificiales	Feuerwerk	Feux d'artifice	Fogos de artifício	烟花	花火	불꽃놀이	Havai fişek
+Салют над городами (21:30, 00:00, 03:00)	Fireworks over towns (21:30, 00:00, 03:00)	Fuegos sobre las ciudades (21:30, 00:00, 03:00)	Feuerwerk über Städten (21:30, 00:00, 03:00)	Feux d'artifice sur les villes (21:30, 00:00, 03:00)	Fogos sobre as cidades (21:30, 00:00, 03:00)	城市上空烟花（21:30、00:00、03:00）	街の上空に花火（21:30、00:00、03:00）	도시 위 불꽃놀이 (21:30, 00:00, 03:00)	Şehirlerin üzerinde havai fişek (21:30, 00:00, 03:00)
+Салют сейчас	Fireworks now	Fuegos ahora	Feuerwerk jetzt	Feu d'artifice maintenant	Fogos agora	立即放烟花	今すぐ花火	지금 불꽃놀이	Şimdi havai fişek
+Сразу	Instant	Al instante	Sofort	Immédiat	Imediato	即时	即時	즉시	Anında
+Колеи от техники	Vehicle tracks	Huellas de vehículos	Fahrzeugspuren	Traces de véhicules	Rastros de veículos	车辆履带痕迹	車両のわだち	차량 바퀴 자국	Araç izleri
+Снежные взрывы	Snow explosions	Explosiones de nieve	Schnee-Explosionen	Explosions de neige	Explosões de neve	雪地爆炸	雪の爆発	눈 폭발	Kar patlamaları
+Снег из-под шасси и выхлопа	Snow spray from gear and exhaust	Nieve del tren y del escape	Schnee von Fahrwerk und Abgas	Neige soulevée par le train et la tuyère	Neve do trem de pouso e do escape	起落架与尾喷扬雪	脚と排気による雪煙	랜딩기어·배기로 날리는 눈	İniş takımı ve egzozdan kar
+Снег копится на самолётах под открытым небом	Snow builds up on aircraft parked outside	La nieve se acumula en aviones a la intemperie	Schnee sammelt sich auf Flugzeugen im Freien	La neige s'accumule sur les avions dehors	Neve se acumula em aviões ao ar livre	露天停放的飞机会积雪	屋外駐機機に雪が積もる	야외 항공기에 눈이 쌓임	Açıkta duran uçaklarda kar birikir
+Иней на фонаре кабины	Canopy frost	Escarcha en la cabina	Raureif auf der Kanzel	Givre sur la verrière	Geada no canopi	座舱盖结霜	キャノピーの霜	캐노피 서리	Kanopi buzlanması
+Сила инея	Frost strength	Intensidad de escarcha	Raureif-Stärke	Intensité du givre	Intensidade da geada	结霜强度	霜の強さ	서리 강도	Buzlanma gücü
+Снежная пыль от самолётов	Snowy dust from low aircraft	Polvo de nieve de aviones	Schneestaub von Flugzeugen	Poussière de neige des avions	Poeira de neve dos aviões	飞机扬起的雪尘	航空機の雪煙	항공기가 날리는 눈먼지	Uçaklardan kar tozu
+После «Применить»	After "Apply"	Tras "Aplicar"	Nach „Anwenden“	Après « Appliquer »	Após "Aplicar"	点击“应用”后生效	「適用」後に反映	"적용" 후 반영	"Uygula"dan sonra
+Снежные валы на ВПП и рулёжках	Snow banks on runways and taxiways	Bancos de nieve en pistas y calles de rodaje	Schneewälle an Pisten und Rollwegen	Bourrelets de neige sur pistes et taxiways	Bancos de neve em pistas e taxiways	跑道和滑行道积雪堆	滑走路・誘導路の雪の壁	활주로·유도로 눈더미	Pist ve taksi yollarında kar setleri
+ВПП перерисовываются после «Применить».	Runways are repainted after "Apply".	Las pistas se repintan tras "Aplicar".	Pisten werden nach „Anwenden“ neu gezeichnet.	Les pistes sont redessinées après « Appliquer ».	As pistas são redesenhadas após "Aplicar".	点击“应用”后重绘跑道。	「適用」後に滑走路を再描画。	"적용" 후 활주로를 다시 그림.	Pistler "Uygula"dan sonra yeniden çizilir.
+Земля	Ground	Suelo	Boden	Sol	Solo	地面	地面	지면	Zemin
+Количество снега	Snow amount	Cantidad de nieve	Schneemenge	Quantité de neige	Quantidade de neve	积雪量	積雪量	적설량	Kar miktarı
+Яркость снега	Snow brightness	Brillo de la nieve	Schneehelligkeit	Luminosité de la neige	Brilho da neve	雪的亮度	雪の明るさ	눈 밝기	Kar parlaklığı
+Грязь	Mud	Barro	Schlamm	Boue	Lama	泥泞	泥	진흙	Çamur
+Иней на деревьях	Frost on trees	Escarcha en los árboles	Raureif an Bäumen	Givre sur les arbres	Geada nas árvores	树木结霜	樹木の霜	나무 서리	Ağaçlarda kırağı
+Спрятать траву	Hide grass	Ocultar hierba	Gras ausblenden	Masquer l'herbe	Ocultar grama	隐藏草地	草を隠す	풀 숨기기	Çimleri gizle
+Снег на земле перерисовывается после «Применить».	Ground snow is repainted after "Apply".	La nieve del suelo se repinta tras "Aplicar".	Bodenschnee wird nach „Anwenden“ neu gezeichnet.	La neige au sol est redessinée après « Appliquer ».	A neve do solo é redesenhada após "Aplicar".	点击“应用”后重绘地面积雪。	「適用」後に地面の雪を再描画。	"적용" 후 지면 눈을 다시 그림.	Zemin karı "Uygula"dan sonra yeniden çizilir.
+Снег на крышах и технике	Snow on roofs and vehicles	Nieve en techos y vehículos	Schnee auf Dächern und Fahrzeugen	Neige sur toits et véhicules	Neve em telhados e veículos	屋顶和车辆积雪	屋根と車両の雪	지붕과 차량의 눈	Çatılarda ve araçlarda kar
+Грязь на технике	Mud on vehicles	Barro en vehículos	Schlamm an Fahrzeugen	Boue sur les véhicules	Lama nos veículos	车辆泥泞	車両の泥	차량의 진흙	Araçlarda çamur
+Перерисовка техники и зданий.	Repaints vehicles and buildings.	Repinta vehículos y edificios.	Zeichnet Fahrzeuge und Gebäude neu.	Redessine véhicules et bâtiments.	Redesenha veículos e prédios.	重绘车辆与建筑。	車両と建物を再描画。	차량과 건물을 다시 그림.	Araçları ve binaları yeniden çizer.
+Яркость	Brightness	Brillo	Helligkeit	Luminosité	Brilho	亮度	明るさ	밝기	Parlaklık
+Только ночью	Night only	Solo de noche	Nur nachts	Seulement la nuit	Só à noite	仅夜间	夜のみ	밤에만	Sadece gece
+На зданиях	On buildings	En edificios	An Gebäuden	Sur les bâtiments	Nos prédios	建筑上	建物に	건물에	Binalarda
+На технике	On vehicles	En vehículos	An Fahrzeugen	Sur les véhicules	Nos veículos	车辆上	車両に	차량에	Araçlarda
+Доля зданий	Share of buildings	Proporción de edificios	Anteil der Gebäude	Part des bâtiments	Parcela de prédios	建筑比例	建物の割合	건물 비율	Bina oranı
+Гирлянды строятся заново.	Garlands are rebuilt.	Las guirnaldas se reconstruyen.	Lichterketten werden neu gebaut.	Les guirlandes sont reconstruites.	Os pisca-piscas são refeitos.	重新生成彩灯。	イルミネーションを再構築。	전구 장식을 다시 만듦.	Işık zincirleri yeniden kurulur.
+Применить	Apply	Aplicar	Anwenden	Appliquer	Aplicar	应用	適用	적용	Uygula
+Обработка…	Processing…	Procesando…	Verarbeitung…	Traitement…	Processando…	处理中…	処理中…	처리 중…	İşleniyor…
+Координаты камеры	Camera coordinates	Coordenadas de la cámara	Kamerakoordinaten	Coordonnées de la caméra	Coordenadas da câmera	相机坐标	カメラ座標	카메라 좌표	Kamera koordinatları
+Копировать	Copy	Copiar	Kopieren	Copier	Copiar	复制	コピー	복사	Kopyala
+карта: 	map: 	mapa: 	Karte: 	carte : 	mapa: 	地图：	マップ：	맵: 	harita: 
+   ·   курс 	   ·   heading 	   ·   rumbo 	   ·   Kurs 	   ·   cap 	   ·   rumo 	   ·   航向 	   ·   方位 	   ·   방위 	   ·   yön 
+камеры нет — зайди в миссию	no camera — enter a mission	sin cámara: entra en una misión	keine Kamera – starte eine Mission	pas de caméra — lancez une mission	sem câmera — entre em uma missão	没有相机——请进入任务	カメラなし — ミッションに入ってください	카메라 없음 — 미션에 들어가세요	kamera yok — bir göreve gir
+Поставить туда, куда смотрит камера	Place where the camera looks	Colocar donde mira la cámara	Dort platzieren, wohin die Kamera schaut	Placer là où regarde la caméra	Colocar onde a câmera olha	放置在相机注视处	カメラの向いている所に配置	카메라가 보는 곳에 배치	Kameranın baktığı yere koy
+Масштаб	Scale	Escala	Maßstab	Échelle	Escala	缩放	スケール	크기	Ölçek
+Редактор	Editor	Editor	Editor	Éditeur	Editor	编辑器	エディター	편집기	Düzenleyici
+Выбрать (прицел / ближайший)	Select (crosshair / nearest)	Seleccionar (mira / más cercano)	Auswählen (Fadenkreuz / nächstes)	Sélectionner (viseur / plus proche)	Selecionar (mira / mais próximo)	选择（准星/最近）	選択（照準／最寄り）	선택 (조준점 / 가장 가까운)	Seç (nişangah / en yakın)
+Снять выбор	Deselect	Deseleccionar	Abwählen	Désélectionner	Desmarcar	取消选择	選択解除	선택 해제	Seçimi kaldır
+Перенести туда, куда смотрю	Move to where I look	Mover adonde miro	Dorthin verschieben, wohin ich schaue	Déplacer là où je regarde	Mover para onde olho	移到我注视的位置	見ている場所へ移動	보는 곳으로 이동	Baktığım yere taşı
+На землю	Snap to ground	Al suelo	Auf den Boden	Poser au sol	No chão	贴地	地面に合わせる	지면에 붙이기	Yere oturt
+← 10 м	← 10 m	← 10 m	← 10 m	← 10 m	← 10 m	← 10 米	← 10 m	← 10 m	← 10 m
+↑ 10 м	↑ 10 m	↑ 10 m	↑ 10 m	↑ 10 m	↑ 10 m	↑ 10 米	↑ 10 m	↑ 10 m	↑ 10 m
+↓ 10 м	↓ 10 m	↓ 10 m	↓ 10 m	↓ 10 m	↓ 10 m	↓ 10 米	↓ 10 m	↓ 10 m	↓ 10 m
+→ 10 м	→ 10 m	→ 10 m	→ 10 m	→ 10 m	→ 10 m	→ 10 米	→ 10 m	→ 10 m	→ 10 m
+Выше 2 м	Up 2 m	Subir 2 m	2 m höher	Monter de 2 m	Subir 2 m	升高 2 米	2 m 上げる	2 m 위로	2 m yukarı
+Ниже 2 м	Down 2 m	Bajar 2 m	2 m tiefer	Descendre de 2 m	Descer 2 m	降低 2 米	2 m 下げる	2 m 아래로	2 m aşağı
+Меньше	Smaller	Más pequeño	Kleiner	Plus petit	Menor	缩小	小さく	작게	Küçült
+Больше	Bigger	Más grande	Größer	Plus grand	Maior	放大	大きく	크게	Büyüt
+Удалить	Delete	Eliminar	Löschen	Supprimer	Excluir	删除	削除	삭제	Sil
+Стрелки — относительно направления камеры.	Arrows are relative to the camera direction.	Las flechas siguen la dirección de la cámara.	Pfeile beziehen sich auf die Kamerarichtung.	Les flèches suivent l'orientation de la caméra.	As setas seguem a direção da câmera.	箭头方向以相机朝向为准。	矢印はカメラの向き基準です。	화살표는 카메라 방향 기준입니다.	Oklar kamera yönüne göredir.
+Удалить ближайший	Delete nearest	Eliminar el más cercano	Nächstes löschen	Supprimer le plus proche	Excluir o mais próximo	删除最近的	最寄りを削除	가장 가까운 것 삭제	En yakını sil
+Перезагрузить файл	Reload file	Recargar archivo	Datei neu laden	Recharger le fichier	Recarregar arquivo	重新加载文件	ファイル再読込	파일 다시 불러오기	Dosyayı yeniden yükle
+Вернуть стандартную расстановку	Restore default layout	Restaurar la distribución original	Standardanordnung wiederherstellen	Restaurer la disposition par défaut	Restaurar layout padrão	恢复默认布置	デフォルト配置に戻す	기본 배치 복원	Varsayılan yerleşimi geri yükle
+Показывать декор	Show decorations	Mostrar decoración	Deko anzeigen	Afficher le décor	Mostrar decoração	显示装饰	デコレーションを表示	장식 표시	Dekoru göster
+   ·   целых: 	   ·   intact: 	   ·   intactos: 	   ·   intakt: 	   ·   intacts : 	   ·   intactos: 	   ·   完好：	   ·   無傷：	   ·   온전함: 	   ·   sağlam: 
+Всё сохраняется в BepInEx/config/winter_decor.txt	Everything is saved to BepInEx/config/winter_decor.txt	Todo se guarda en BepInEx/config/winter_decor.txt	Alles wird in BepInEx/config/winter_decor.txt gespeichert	Tout est enregistré dans BepInEx/config/winter_decor.txt	Tudo é salvo em BepInEx/config/winter_decor.txt	全部保存在 BepInEx/config/winter_decor.txt	すべて BepInEx/config/winter_decor.txt に保存	모두 BepInEx/config/winter_decor.txt 에 저장됨	Her şey BepInEx/config/winter_decor.txt dosyasına kaydedilir
+Пресеты	Presets	Preajustes	Voreinstellungen	Préréglages	Predefinições	预设	プリセット	프리셋	Hazır ayarlar
+Лёгкая зима	Light winter	Invierno suave	Leichter Winter	Hiver léger	Inverno leve	轻度冬季	軽い冬	가벼운 겨울	Hafif kış
+Глубокий снег	Deep snow	Nieve profunda	Tiefschnee	Neige profonde	Neve profunda	深雪	深雪	깊은 눈	Derin kar
+Новый год	New Year	Año Nuevo	Neujahr	Nouvel An	Ano Novo	新年	新年	새해	Yılbaşı
+Общее	General	General	Allgemein	Général	Geral	常规	一般	일반	Genel
+Зима включена	Winter enabled	Invierno activado	Winter aktiv	Hiver activé	Inverno ativado	启用冬季	冬を有効化	겨울 사용	Kış açık
+Снежинки в меню	Snowflakes in menus	Copos en los menús	Schneeflocken in Menüs	Flocons dans les menus	Flocos nos menus	菜单中的雪花	メニューに雪	메뉴 눈송이	Menülerde kar taneleri
+Кэш текстур	Texture cache	Caché de texturas	Textur-Cache	Cache de textures	Cache de texturas	纹理缓存	テクスチャキャッシュ	텍스처 캐시	Doku önbelleği
+Сохранить настройки	Save settings	Guardar ajustes	Einstellungen speichern	Enregistrer les réglages	Salvar configurações	保存设置	設定を保存	설정 저장	Ayarları kaydet
+Очистить кэш	Clear cache	Vaciar caché	Cache leeren	Vider le cache	Limpar cache	清除缓存	キャッシュ削除	캐시 지우기	Önbelleği temizle
+Состояние	Status	Estado	Status	État	Status	状态	状態	상태	Durum
+Текстуры рисуются в фоне, игра не замирает. Результат кладётся в кэш — со второго запуска мгновенно.	Textures are painted in the background without freezing the game, then cached, so later launches load instantly.	Las texturas se pintan en segundo plano sin congelar el juego y se guardan en caché: desde el segundo inicio es instantáneo.	Texturen werden im Hintergrund erzeugt, ohne das Spiel einzufrieren, und zwischengespeichert – ab dem zweiten Start sofort.	Les textures sont générées en arrière-plan sans figer le jeu, puis mises en cache : instantané dès le 2e lancement.	As texturas são geradas em segundo plano sem travar o jogo e ficam em cache: a partir da 2ª vez é instantâneo.	纹理在后台生成，不会卡住游戏，并写入缓存，第二次启动起即时加载。	テクスチャはゲームを止めずにバックグラウンドで生成・キャッシュされ、2回目以降は即時です。	텍스처는 게임을 멈추지 않고 백그라운드에서 생성되어 캐시되며, 두 번째 실행부터 즉시 로드됩니다.	Dokular oyunu dondurmadan arka planda üretilip önbelleğe alınır; ikinci açılıştan itibaren anında yüklenir.
+Мультиплеер	Multiplayer	Multijugador	Mehrspieler	Multijoueur	Multijogador	多人游戏	マルチプレイ	멀티플레이	Çok oyunculu
+Погода в режиме «Авто», салют и разрушение декора считаются от общих игровых часов и взрывов — у всех игроков с модом картина одинаковая. Расстановка декора вшита в dll, поэтому совпадает у всех с одной версией мода.	Auto weather, fireworks and decoration damage follow the shared game clock and explosions, so everyone with the mod sees the same thing. The decoration layout is built into the dll, so it matches for everyone on the same version.	El clima automático, los fuegos y los daños a la decoración siguen el reloj y las explosiones comunes: todos con el mod ven lo mismo. La decoración va dentro del dll, igual para todos con la misma versión.	Auto-Wetter, Feuerwerk und Deko-Schäden folgen der gemeinsamen Spieluhr und den Explosionen – alle mit dem Mod sehen dasselbe. Die Deko ist in der dll enthalten und bei gleicher Version identisch.	La météo auto, les feux d'artifice et les dégâts du décor suivent l'horloge et les explosions partagées : tous les joueurs avec le mod voient la même chose. Le décor est intégré à la dll, identique pour une même version.	Clima automático, fogos e danos à decoração seguem o relógio e as explosões compartilhadas: todos com o mod veem o mesmo. A decoração está no dll, igual para todos na mesma versão.	自动天气、烟花和装饰损坏都基于共享的游戏时间和爆炸，所有装有本模组的玩家看到的一致。装饰布置内置于 dll，同版本完全相同。	自動天候・花火・装飾の破壊は共有のゲーム時計と爆発に基づくため、MOD導入者全員で同じ表示になります。装飾配置は dll に内蔵され、同じバージョンなら一致します。	자동 날씨, 불꽃놀이, 장식 파괴는 공유 게임 시계와 폭발을 따르므로 모드를 쓰는 모두에게 똑같이 보입니다. 장식 배치는 dll에 내장되어 같은 버전이면 동일합니다.	Otomatik hava, havai fişek ve dekor hasarı ortak oyun saatine ve patlamalara göre çalışır; modu kullanan herkes aynısını görür. Dekor yerleşimi dll içindedir, aynı sürümde herkes için aynıdır.
+скопировано	copied	copiado	kopiert	copié	copiado	已复制	コピーしました	복사됨	kopyalandı
+сохранено	saved	guardado	gespeichert	enregistré	salvo	已保存	保存しました	저장됨	kaydedildi
+кэш очищен	cache cleared	caché vaciada	Cache geleert	cache vidé	cache limpo	缓存已清除	キャッシュを削除しました	캐시 삭제됨	önbellek temizlendi
+файл перечитан	file reloaded	archivo recargado	Datei neu geladen	fichier rechargé	arquivo recarregado	文件已重新加载	ファイルを再読込しました	파일 다시 불러옴	dosya yeniden yüklendi
+стандартный декор восстановлен	default decorations restored	decoración original restaurada	Standard-Deko wiederhergestellt	décor par défaut restauré	decoração padrão restaurada	已恢复默认装饰	デフォルトの装飾を復元しました	기본 장식 복원됨	varsayılan dekor geri yüklendi
+пресет применён	preset applied	preajuste aplicado	Voreinstellung angewendet	préréglage appliqué	predefinição aplicada	已应用预设	プリセットを適用しました	프리셋 적용됨	hazır ayar uygulandı
+обработка...	processing...	procesando...	Verarbeitung...	traitement...	processando...	处理中...	処理中...	처리 중...	işleniyor...
+Язык	Language	Idioma	Sprache	Langue	Idioma	语言	言語	언어	Dil
+Авто	Auto	Auto	Auto	Auto	Auto	自动	自動	자동	Otomatik
+Как в миссии	As in mission	Como en la misión	Wie in der Mission	Comme dans la mission	Como na missão	与任务一致	ミッション通り	미션 그대로	Görevdeki gibi
+Ясно	Clear	Despejado	Klar	Dégagé	Limpo	晴朗	快晴	맑음	Açık
+Облачно	Overcast	Nublado	Bewölkt	Couvert	Nublado	阴天	曇り	흐림	Kapalı
+Лёгкий снег	Light snow	Nieve ligera	Leichter Schnee	Neige légère	Neve leve	小雪	小雪	약한 눈	Hafif kar
+Сильный снегопад	Heavy snow	Nevada intensa	Starker Schneefall	Forte chute de neige	Nevasca forte	大雪	大雪	폭설	Yoğun kar
+Метель	Blizzard	Ventisca	Schneesturm	Blizzard	Nevasca com vento	暴风雪	吹雪	눈보라	Tipi
+Буран	Whiteout	Tormenta blanca	Whiteout	Tempête blanche	Tempestade branca	白化暴雪	ホワイトアウト	화이트아웃	Beyaz fırtına
+Ледяной туман	Ice fog	Niebla helada	Eisnebel	Brouillard givrant	Neblina gelada	冰雾	氷霧	빙무	Buz sisi
+Снежная гроза	Thundersnow	Tormenta de nieve	Schneegewitter	Orage de neige	Tempestade de neve	雷雪	雷雪	뇌설	Karlı fırtına
+Ёлка	Christmas tree	Árbol de Navidad	Weihnachtsbaum	Sapin de Noël	Árvore de Natal	圣诞树	クリスマスツリー	크리스마스 트리	Yılbaşı ağacı
+Серебряная ёлка	Silver tree	Árbol plateado	Silberbaum	Sapin argenté	Árvore prateada	银色圣诞树	シルバーツリー	은빛 트리	Gümüş ağaç
+Ельник	Fir grove	Bosque de abetos	Tannenhain	Bosquet de sapins	Bosque de pinheiros	冷杉林	モミの林	전나무 숲	Köknar korusu
+Снеговик	Snowman	Muñeco de nieve	Schneemann	Bonhomme de neige	Boneco de neve	雪人	雪だるま	눈사람	Kardan adam
+Подарки	Presents	Regalos	Geschenke	Cadeaux	Presentes	礼物	プレゼント	선물	Hediyeler
+Леденец	Candy cane	Bastón de caramelo	Zuckerstange	Sucre d'orge	Bengala doce	拐杖糖	キャンディケイン	지팡이 사탕	Baston şeker
+Шар	Bauble	Bola	Christbaumkugel	Boule	Bola	圣诞球	オーナメント	장식볼	Süs topu
+Пряничный дом	Gingerbread house	Casa de jengibre	Lebkuchenhaus	Maison en pain d'épices	Casa de gengibre	姜饼屋	ジンジャーブレッドハウス	진저브레드 하우스	Zencefilli ev
+Снежинка	Snowflake	Copo de nieve	Schneeflocke	Flocon	Floco de neve	雪花	雪の結晶	눈송이	Kar tanesi
+Арка	Arch	Arco	Bogen	Arche	Arco	拱门	アーチ	아치	Kemer
+Олень	Reindeer	Reno	Rentier	Renne	Rena	驯鹿	トナカイ	순록	Ren geyiği
+Сани	Sleigh	Trineo	Schlitten	Traîneau	Trenó	雪橇	そり	썰매	Kızak
+Фонарь	Lantern	Farol	Laterne	Lanterne	Lampião	路灯	街灯	가로등	Fener
+Щелкунчик	Nutcracker	Cascanueces	Nussknacker	Casse-noisette	Quebra-nozes	胡桃夹子	くるみ割り人形	호두까기 인형	Fındıkkıran
+Колокола	Bells	Campanas	Glocken	Cloches	Sinos	铃铛	ベル	종	Çanlar
+Свечи	Candles	Velas	Kerzen	Bougies	Velas	蜡烛	キャンドル	양초	Mumlar
+Иглу	Igloo	Iglú	Iglu	Igloo	Iglu	冰屋	イグルー	이글루	İglo
+Кружка какао	Cocoa mug	Taza de cacao	Kakaobecher	Tasse de cacao	Caneca de chocolate	可可杯	ココアマグ	코코아 머그	Kakao kupası
+Пряничный человек	Gingerbread man	Hombre de jengibre	Lebkuchenmann	Bonhomme en pain d'épices	Homem de gengibre	姜饼人	ジンジャーブレッドマン	진저브레드맨	Zencefilli adam
+Венок	Wreath	Corona	Kranz	Couronne	Guirlanda	花环	リース	화환	Çelenk
+Пингвин	Penguin	Pingüino	Pinguin	Pingouin	Pinguim	企鹅	ペンギン	펭귄	Penguen
+Носок	Stocking	Calcetín	Strumpf	Chaussette	Meia	圣诞袜	靴下	양말	Çorap
+Шапка Санты	Santa hat	Gorro de Papá Noel	Weihnachtsmütze	Bonnet de Père Noël	Gorro de Papai Noel	圣诞帽	サンタ帽	산타 모자	Noel Baba şapkası
+Морось	Drizzle	Llovizna	Nieselregen	Bruine	Garoa	毛毛雨	霧雨	이슬비	Çisenti
+Дождь	Rain	Lluvia	Regen	Pluie	Chuva	雨	雨	비	Yağmur
+Ливень	Downpour	Aguacero	Platzregen	Averse	Aguaceiro	暴雨	豪雨	폭우	Sağanak
+Гроза	Thunderstorm	Tormenta	Gewitter	Orage	Tempestade	雷暴	雷雨	뇌우	Gök gürültülü fırtına
+Мокрый снег	Sleet	Aguanieve	Schneeregen	Neige fondue	Chuva com neve	雨夹雪	みぞれ	진눈깨비	Sulu kar
+Туман	Fog	Niebla	Nebel	Brouillard	Neblina	雾	霧	안개	Sis
+Картинка	Picture	Imagen	Bild	Image	Imagem	画面	画質	화면	Görüntü
+Сочная зимняя картинка	Rich winter look	Aspecto invernal vivo	Satter Winter-Look	Rendu hivernal riche	Visual de inverno vivo	鲜明的冬季画面	鮮やかな冬の見た目	선명한 겨울 화면	Canlı kış görünümü
+Сила	Strength	Intensidad	Stärke	Intensité	Intensidade	强度	強さ	강도	Güç
+Контраст, цвет, холодные тени, тёплое солнце на снегу, мягкое свечение. Подстраивается под погоду.	Contrast, colour, cool shadows, warm sun on the snow and a soft glow. Adapts to the weather.	Contraste, color, sombras frías, sol cálido sobre la nieve y un brillo suave. Se adapta al clima.	Kontrast, Farbe, kühle Schatten, warme Sonne auf dem Schnee und sanftes Leuchten. Passt sich dem Wetter an.	Contraste, couleur, ombres froides, soleil chaud sur la neige et léger halo. S'adapte à la météo.	Contraste, cor, sombras frias, sol quente na neve e brilho suave. Adapta-se ao clima.	对比度、色彩、冷色阴影、雪上暖阳与柔和泛光，随天气自动调整。	コントラスト、色、冷たい影、雪に当たる暖かな日差し、柔らかな光。天候に合わせて変化。	대비, 색감, 차가운 그림자, 눈 위의 따뜻한 햇빛, 부드러운 빛. 날씨에 맞춰 조정됩니다.	Kontrast, renk, soğuk gölgeler, karda sıcak güneş ve yumuşak parıltı. Havaya uyum sağlar.
+Звук	Sound	Sonido	Ton	Son	Som	声音	サウンド	사운드	Ses
+Ветер, дождь, гром, хруст снега, бубенцы	Wind, rain, thunder, snow crunch, sleigh bells	Viento, lluvia, truenos, crujido de nieve, cascabeles	Wind, Regen, Donner, Schneeknirschen, Schlittenglocken	Vent, pluie, tonnerre, neige qui craque, grelots	Vento, chuva, trovão, neve rangendo, sinos de trenó	风声、雨声、雷声、踩雪声、雪橇铃	風・雨・雷・雪を踏む音・そりの鈴	바람, 비, 천둥, 눈 밟는 소리, 썰매 방울	Rüzgar, yağmur, gök gürültüsü, kar çıtırtısı, kızak çanları
+Громкость	Volume	Volumen	Lautstärke	Volume	Volume	音量	音量	음량	Ses düzeyi
+Снег нарастает в снегопад и тает в ясную погоду	Snow builds up in snowfall and melts in clear weather	La nieve se acumula al nevar y se derrite con buen tiempo	Schnee wächst bei Schneefall und taut bei klarem Wetter	La neige s'accumule quand il neige et fond par temps clair	A neve aumenta com a nevasca e derrete com tempo limpo	下雪时积雪变厚，晴天时融化	降雪で積もり、晴れると溶ける	눈이 오면 쌓이고 맑으면 녹음	Kar yağışta birikir, açık havada erir
+Слой снега: 	Snow layer: 	Capa de nieve: 	Schneedecke: 	Couche de neige : 	Camada de neve: 	积雪：	積雪：	적설: 	Kar tabakası: 
+тонкий	thin	fina	dünn	mince	fina	薄	薄い	얇음	ince
+обычный	normal	normal	normal	normale	normal	正常	普通	보통	normal
+глубокий	deep	profunda	tief	épaisse	profunda	深	深い	깊음	derin
+Скорость техники по снегу	Vehicle speed in snow	Velocidad de vehículos en nieve	Fahrzeugtempo im Schnee	Vitesse des véhicules dans la neige	Velocidade dos veículos na neve	车辆雪地速度	雪上の車両速度	눈길 차량 속도	Karda araç hızı
+Зимний камуфляж техники	Winter camo on vehicles	Camuflaje invernal en vehículos	Winter-Tarnung für Fahrzeuge	Camouflage hivernal des véhicules	Camuflagem de inverno nos veículos	车辆冬季迷彩	車両の冬季迷彩	차량 겨울 위장	Araçlara kış kamuflajı
+Режим для слабого ПК	Low-end PC mode	Modo para PC modesto	Modus für schwache PCs	Mode PC modeste	Modo para PC fraco	低配电脑模式	低スペックPCモード	저사양 PC 모드	Zayıf PC modu
+Зимняя тактическая карта	Winter tactical map	Mapa táctico invernal	Winterliche Taktikkarte	Carte tactique hivernale	Mapa tático de inverno	冬季战术地图	冬の戦術マップ	겨울 전술 지도	Kış taktik haritası
+Ветер, гром, хруст снега, бубенцы	Wind, thunder, snow crunch, sleigh bells	Viento, truenos, crujido de nieve, cascabeles	Wind, Donner, Schneeknirschen, Schlittenglocken	Vent, tonnerre, neige qui craque, grelots	Vento, trovão, neve rangendo, sinos de trenó	风声、雷声、踩雪声、雪橇铃	風・雷・雪を踏む音・そりの鈴	바람, 천둥, 눈 밟는 소리, 썰매 방울	Rüzgar, gök gürültüsü, kar çıtırtısı, kızak çanları
+Прочность блоков	Block strength	Resistencia de bloques	Blockfestigkeit	Résistance des blocs	Resistência dos blocos	方块强度	ブロック強度	블록 내구도	Blok dayanıklılığı
